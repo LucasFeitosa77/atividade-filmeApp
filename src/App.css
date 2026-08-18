@@ -3,6 +3,11 @@
    ====================================================== */
 
 /* Área geral da aplicação, centralizada na página. */
+* {
+  padding: 0;
+  margin: 0;
+}
+
 .app {
   max-width: 960px;
   margin: 0 auto;
@@ -20,6 +25,10 @@
 .cabecalho h1 {
   margin: 0;
   font-size: 40px;
+}
+
+.cabecalho h3 {
+  color: #666;
 }
 
 .cabecalho p {
@@ -83,6 +92,7 @@
 .cartao-titulo {
   font-size: 18px;
   margin: 0 0 8px 0;
+  color: #000;
 }
 
 .cartao-ano {
@@ -109,4 +119,5 @@
 
 .cartao-botao:hover {
   background-color: #3048c0;
+  transition: 0.3s;
 }

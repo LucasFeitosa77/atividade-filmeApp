@@ -1,5 +1,7 @@
 // useState é a "ferramenta" do React que dá MEMÓRIA a um componente.
 import { useState } from 'react'
+import BotaoCurtir from './BotaoCurtir.jsx'
+
 
 // CartaoFilme mostra UM único filme, recebido de fora pelas props.
 function CartaoFilme({ filme }) {
@@ -19,6 +21,7 @@ function CartaoFilme({ filme }) {
     <div className="cartao">
       <h2 className="cartao-titulo">{filme.titulo}</h2>
       <p className="cartao-ano">Ano: {filme.ano}</p>
+      <p className="cartao-diretor">Diretor: {filme.diretor}</p>
 
       {/* Mostramos um texto diferente dependendo do estado "assistido". */}
       <p className="cartao-status">
@@ -29,6 +32,8 @@ function CartaoFilme({ filme }) {
       <button className="cartao-botao" onClick={alternarAssistido}>
         Marcar como {assistido ? 'não assistido' : 'assistido'}
       </button>
+      
+      <BotaoCurtir />
     </div>
   )
 }

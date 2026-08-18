@@ -1,0 +1,20 @@
+.container {
+    display: flex;
+    margin-left: 50px
+}
+
+.buttonLike {
+    display: flex;
+    margin: 3px;
+    padding: 2px 1px;
+    background-color: #4361ee;
+    border:#4361ee;
+    border-radius: 3px;
+    height: 25px;
+    cursor: pointer;
+}
+
+.buttonLike:hover {
+    background-color: #3048c0;
+    transition: 0.3s;
+}
